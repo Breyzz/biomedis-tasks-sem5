@@ -468,7 +468,7 @@ def start_mqtt(state: DashboardState, broker: str, port: int):
 
 def main():
     ap = argparse.ArgumentParser(description="IBESLab HW5 ECG dashboard")
-    ap.add_argument("--id", default="101052400007", help="STUDENT_ID di hw5.ino")
+    ap.add_argument("--id", default="", help="STUDENT_ID di hw5.ino")
     ap.add_argument("--mac", default=None, help="efuse MAC ESP32 (opsional)")
     ap.add_argument("--broker", default="10.21.72.3")
     ap.add_argument("--port", type=int, default=1883)
