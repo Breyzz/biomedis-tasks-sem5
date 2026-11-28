@@ -4,8 +4,8 @@
 #include "akun-telu.h"
 #include "fake_ecg.h"
 
-const char* STUDENT_ID   = "101052400007";
-const char* STUDENT_NAME = "Rembrandt Amadeo Putra";
+const char* STUDENT_ID   = "";
+const char* STUDENT_NAME = "";
 
 const char* MQTT_HOST = "10.21.72.3";
 const uint16_t MQTT_PORT = 1883;
